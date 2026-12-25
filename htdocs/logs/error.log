@@ -1,0 +1,10 @@
+[2026-12-24 22:51:52] EXCEPTION: Call to undefined method PatientController::view() in /home/vol13_3/infinityfree.com/if0_43773904/htdocs/app/controllers/PatientController.php:30
+#0 /home/vol13_3/infinityfree.com/if0_43773904/htdocs/app/core/ErrorHandler.php(38): log
+#1 unknown(0): handleException
+
+--------------------------------------------------------------------------------
+[2026-12-24 22:52:50] EXCEPTION: Call to undefined method PatientController::view() in /home/vol13_3/infinityfree.com/if0_43773904/htdocs/app/controllers/PatientController.php:30
+#0 /home/vol13_3/infinityfree.com/if0_43773904/htdocs/app/core/ErrorHandler.php(38): log
+#1 unknown(0): handleException
+
+--------------------------------------------------------------------------------
